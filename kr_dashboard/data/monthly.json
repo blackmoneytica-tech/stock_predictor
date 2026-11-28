@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28 02:47:46",
+  "timestamp": "2026-11-29 01:32:28",
   "last_rebal": "2026-11-27",
   "next_rebal": "21일 후",
   "next_rebal_date": "2026-12-27",
@@ -39,7 +39,7 @@
       "name": "현대글로비스",
       "sector": "Auto",
       "mom120": -0.047281323877068515,
-      "status": "BUY",
+      "status": "HOLD",
       "close": 201500.0,
       "below_ema200": false
     },
@@ -71,11 +71,5 @@
       "below_ema200": true
     }
   ],
-  "sells": [
-    {
-      "code": "051900",
-      "name": "LG생활건강",
-      "sector": "Consumer"
-    }
-  ]
+  "sells": []
 }
