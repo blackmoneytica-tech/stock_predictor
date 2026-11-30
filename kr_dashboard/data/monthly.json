@@ -13,8 +13,14 @@
       "sector": "Bio",
       "mom120": 0.2521246458923512,
       "status": "HOLD",
-      "close": 221000.0,
-      "below_ema200": false
+      "close": 222000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.1821497997970864,
+      "inst_5d_pct": 0.1947931752879127,
+      "combo_5d_pct": 0.37694297508499913,
+      "flow_rank": 44,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "128940",
@@ -22,8 +28,14 @@
       "sector": "Bio",
       "mom120": -0.0010172939979654627,
       "status": "HOLD",
-      "close": 491000.0,
-      "below_ema200": false
+      "close": 494500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.3040625131285972,
+      "inst_5d_pct": 0.4961979582405579,
+      "combo_5d_pct": 0.19213544511196068,
+      "flow_rank": 25,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "011200",
@@ -31,8 +43,14 @@
       "sector": "Logistics",
       "mom120": 0.13914373088685017,
       "status": "HOLD",
-      "close": 22350.0,
-      "below_ema200": false
+      "close": 22750.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.37117785766747846,
+      "inst_5d_pct": 0.06488461092427229,
+      "combo_5d_pct": 0.43606246859175074,
+      "flow_rank": 47,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "086280",
@@ -40,8 +58,14 @@
       "sector": "Auto",
       "mom120": -0.047281323877068515,
       "status": "HOLD",
-      "close": 201500.0,
-      "below_ema200": false
+      "close": 210000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.29923300346105014,
+      "inst_5d_pct": -0.07541263022418561,
+      "combo_5d_pct": 0.22382037323686454,
+      "flow_rank": 32,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "033780",
@@ -49,8 +73,14 @@
       "sector": "Consumer",
       "mom120": 0.004550625711035261,
       "status": "HOLD",
-      "close": 176600.0,
-      "below_ema200": false
+      "close": 174500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.5917173951718323,
+      "inst_5d_pct": 0.020002629889467292,
+      "combo_5d_pct": -0.5717147652823651,
+      "flow_rank": 1,
+      "flow_universe_n": 50,
+      "flow_bottom": true
     },
     {
       "code": "316140",
@@ -58,8 +88,14 @@
       "sector": "Finance",
       "mom120": 0.023026315789473673,
       "status": "HOLD",
-      "close": 31100.0,
-      "below_ema200": true
+      "close": 31250.0,
+      "below_ema200": true,
+      "frgn_5d_pct": -0.01596472740046271,
+      "inst_5d_pct": 0.034957665612849305,
+      "combo_5d_pct": 0.018992938212386592,
+      "flow_rank": 13,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "086790",
@@ -67,9 +103,16 @@
       "sector": "Finance",
       "mom120": -0.018242122719734688,
       "status": "HOLD",
-      "close": 118400.0,
-      "below_ema200": true
+      "close": 118700.0,
+      "below_ema200": true,
+      "frgn_5d_pct": -0.15376448790251687,
+      "inst_5d_pct": 0.1663353214049039,
+      "combo_5d_pct": 0.012570833502387038,
+      "flow_rank": 11,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     }
   ],
-  "sells": []
+  "sells": [],
+  "flow_updated": "2026-12-01 04:58:38"
 }
