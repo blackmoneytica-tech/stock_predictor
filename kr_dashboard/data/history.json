@@ -1223,6 +1223,14 @@
       "lev": 2.0,
       "proxy": 67.54219409374892,
       "gate": "normal"
+    },
+    {
+      "date": "2026-12-21",
+      "zone": "PANIC (MAX BUY)",
+      "zone_label": "panic",
+      "lev": 2.0,
+      "proxy": 67.07935507933252,
+      "gate": "normal"
     }
   ]
 }
