@@ -14,7 +14,13 @@
       "mom120": 0.5476190476190477,
       "status": "BUY",
       "close": 305500.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": 0.04035214115981597,
+      "inst_5d_pct": 0.34886116588300725,
+      "combo_5d_pct": 0.3892133070428232,
+      "flow_rank": 43,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "068270",
@@ -23,7 +29,13 @@
       "mom120": 0.21489971346704873,
       "status": "HOLD",
       "close": 212000.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": 0.37697317527023355,
+      "inst_5d_pct": -0.22688118087352863,
+      "combo_5d_pct": 0.15009199439670493,
+      "flow_rank": 22,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "011200",
@@ -32,7 +44,13 @@
       "mom120": 0.27813504823151125,
       "status": "HOLD",
       "close": 23850.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": 0.05796151784118663,
+      "inst_5d_pct": 0.33946903357756997,
+      "combo_5d_pct": 0.39743055141875655,
+      "flow_rank": 46,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "086280",
@@ -41,7 +59,13 @@
       "mom120": 0.18614061709661112,
       "status": "HOLD",
       "close": 234500.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": 0.051886227305766114,
+      "inst_5d_pct": 0.3062533447287076,
+      "combo_5d_pct": 0.35813957203447366,
+      "flow_rank": 40,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "066570",
@@ -50,7 +74,13 @@
       "mom120": -0.08122090015519923,
       "status": "BUY",
       "close": 177600.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": -0.22731526547425313,
+      "inst_5d_pct": 0.5043240338105243,
+      "combo_5d_pct": 0.27700876833627114,
+      "flow_rank": 35,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "012330",
@@ -59,7 +89,13 @@
       "mom120": -0.0668016194331984,
       "status": "BUY",
       "close": 461000.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": -0.1850390015848112,
+      "inst_5d_pct": 0.49993733729509693,
+      "combo_5d_pct": 0.31489833571028575,
+      "flow_rank": 37,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "128940",
@@ -68,7 +104,13 @@
       "mom120": 0.04976303317535535,
       "status": "HOLD",
       "close": 443000.0,
-      "below_ema200": true
+      "below_ema200": true,
+      "frgn_5d_pct": 0.22556570745452992,
+      "inst_5d_pct": -0.4932969003500982,
+      "combo_5d_pct": -0.2677311928955683,
+      "flow_rank": 5,
+      "flow_universe_n": 50,
+      "flow_bottom": true
     }
   ],
   "sells": [
@@ -87,5 +129,6 @@
       "name": "하나금융지주",
       "sector": "Finance"
     }
-  ]
+  ],
+  "flow_updated": "2026-12-25 23:32:15"
 }
