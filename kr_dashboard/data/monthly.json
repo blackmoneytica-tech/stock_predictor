@@ -13,8 +13,14 @@
       "sector": "Tech",
       "mom120": 0.4838709677419355,
       "status": "HOLD",
-      "close": 299000.0,
-      "below_ema200": false
+      "close": 295500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.028125682489341296,
+      "inst_5d_pct": 0.18682403881761986,
+      "combo_5d_pct": 0.15869835632827856,
+      "flow_rank": 23,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "068270",
@@ -22,8 +28,14 @@
       "sector": "Bio",
       "mom120": 0.24292185730464322,
       "status": "HOLD",
-      "close": 219500.0,
-      "below_ema200": false
+      "close": 224000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.2812980565477992,
+      "inst_5d_pct": 0.17343645940546104,
+      "combo_5d_pct": 0.45473451595326025,
+      "flow_rank": 48,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "011200",
@@ -32,7 +44,13 @@
       "mom120": 0.23560209424083767,
       "status": "HOLD",
       "close": 23600.0,
-      "below_ema200": false
+      "below_ema200": false,
+      "frgn_5d_pct": 0.28701953371140515,
+      "inst_5d_pct": 0.10561256638761364,
+      "combo_5d_pct": 0.39263210009901883,
+      "flow_rank": 42,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "128940",
@@ -40,8 +58,14 @@
       "sector": "Bio",
       "mom120": 0.019495412844036775,
       "status": "HOLD",
-      "close": 444500.0,
-      "below_ema200": false
+      "close": 440000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.16110010595660387,
+      "inst_5d_pct": -0.3047557623500868,
+      "combo_5d_pct": -0.1436556563934829,
+      "flow_rank": 4,
+      "flow_universe_n": 50,
+      "flow_bottom": true
     },
     {
       "code": "086280",
@@ -49,8 +73,14 @@
       "sector": "Auto",
       "mom120": 0.1306789178152119,
       "status": "HOLD",
-      "close": 221500.0,
-      "below_ema200": false
+      "close": 226500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.33527009683817527,
+      "inst_5d_pct": 0.08661766421654415,
+      "combo_5d_pct": 0.4218877610547194,
+      "flow_rank": 46,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "207940",
@@ -58,8 +88,14 @@
       "sector": "Bio",
       "mom120": 0.04789571502397183,
       "status": "BUY",
-      "close": 1462000.0,
-      "below_ema200": false
+      "close": 1465000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.032334378194783575,
+      "inst_5d_pct": 0.37037099622329056,
+      "combo_5d_pct": 0.40270537441807414,
+      "flow_rank": 43,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "066570",
@@ -67,8 +103,14 @@
       "sector": "Tech",
       "mom120": -0.1227249089963599,
       "status": "HOLD",
-      "close": 168700.0,
-      "below_ema200": false
+      "close": 170300.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.21206851578123642,
+      "inst_5d_pct": 0.35736892444135293,
+      "combo_5d_pct": 0.1453004086601165,
+      "flow_rank": 20,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     }
   ],
   "sells": [
@@ -77,5 +119,6 @@
       "name": "현대모비스",
       "sector": "Auto"
     }
-  ]
+  ],
+  "flow_updated": "2026-12-30 00:38:22"
 }
