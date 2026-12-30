@@ -13,8 +13,14 @@
       "sector": "Tech",
       "mom120": 0.5122824974411464,
       "status": "HOLD",
-      "close": 295500.0,
-      "below_ema200": false
+      "close": 299000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.03410343005079234,
+      "inst_5d_pct": 0.09606650482392884,
+      "combo_5d_pct": 0.06196307477313649,
+      "flow_rank": 9,
+      "flow_universe_n": 50,
+      "flow_bottom": true
     },
     {
       "code": "068270",
@@ -22,8 +28,14 @@
       "sector": "Bio",
       "mom120": 0.2200435729847494,
       "status": "HOLD",
-      "close": 224000.0,
-      "below_ema200": false
+      "close": 232000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.15760788536403544,
+      "inst_5d_pct": 0.31170932383555594,
+      "combo_5d_pct": 0.46931720919959136,
+      "flow_rank": 49,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "011200",
@@ -31,8 +43,14 @@
       "sector": "Logistics",
       "mom120": 0.2310902451747523,
       "status": "HOLD",
-      "close": 23600.0,
-      "below_ema200": false
+      "close": 24550.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.1982641009316165,
+      "inst_5d_pct": 0.23941374426672557,
+      "combo_5d_pct": 0.4376778451983421,
+      "flow_rank": 45,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "086280",
@@ -40,8 +58,14 @@
       "sector": "Auto",
       "mom120": 0.14974619289340096,
       "status": "HOLD",
-      "close": 226500.0,
-      "below_ema200": false
+      "close": 228500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.3541507800080133,
+      "inst_5d_pct": 0.05981569321838932,
+      "combo_5d_pct": 0.4139664732264027,
+      "flow_rank": 44,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "207940",
@@ -49,8 +73,14 @@
       "sector": "Bio",
       "mom120": 0.03896214419092514,
       "status": "HOLD",
-      "close": 1465000.0,
-      "below_ema200": false
+      "close": 1588000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": 0.038532225522487994,
+      "inst_5d_pct": 0.41439554958412156,
+      "combo_5d_pct": 0.4529277751066096,
+      "flow_rank": 46,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "066570",
@@ -58,8 +88,14 @@
       "sector": "Tech",
       "mom120": -0.1083769633507854,
       "status": "HOLD",
-      "close": 170300.0,
-      "below_ema200": false
+      "close": 169000.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.22399817870198152,
+      "inst_5d_pct": 0.32875288336390307,
+      "combo_5d_pct": 0.10475470466192155,
+      "flow_rank": 13,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     },
     {
       "code": "051910",
@@ -67,8 +103,14 @@
       "sector": "Chem",
       "mom120": -0.008880994671403242,
       "status": "BUY",
-      "close": 279000.0,
-      "below_ema200": false
+      "close": 287500.0,
+      "below_ema200": false,
+      "frgn_5d_pct": -0.01911764705882353,
+      "inst_5d_pct": 0.4827989392478303,
+      "combo_5d_pct": 0.4636812921890068,
+      "flow_rank": 47,
+      "flow_universe_n": 50,
+      "flow_bottom": false
     }
   ],
   "sells": [
@@ -77,5 +119,6 @@
       "name": "한미약품",
       "sector": "Bio"
     }
-  ]
+  ],
+  "flow_updated": "2026-12-30 23:54:29"
 }
